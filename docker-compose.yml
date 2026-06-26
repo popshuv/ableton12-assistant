@@ -1,0 +1,16 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: ableton-pgvector
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ableton
+      POSTGRES_PASSWORD: ableton
+      POSTGRES_DB: ableton
+    ports:
+      - "5432:5432"
+    volumes:
+      - ableton_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ableton_pgdata:

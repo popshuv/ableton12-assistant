@@ -1,0 +1,56 @@
+slug: reverb
+name: Reverb
+category: audio-effect
+edition: standard
+summary: >-
+  Simulates the sound of a physical space by generating early reflections and a
+  diffuse reverberant tail. Use it to add depth, size, and ambience to any
+  source, from tight rooms to long, washed-out halls.
+parameters:
+  - name: Predelay
+    unit: ms
+    range: [0.5, 250]
+    description: >-
+      Delay before the first reflections are heard. Larger values push the space
+      further back and help keep the dry signal clear and up front.
+  - name: Size
+    range: [0, 500]
+    description: >-
+      Scales the dimensions of the simulated room. Small values give boxy,
+      metallic spaces; large values give cathedral-like washes.
+  - name: Decay Time
+    unit: ms
+    range: [200, 60000]
+    description: >-
+      How long the reverb tail takes to fall by 60 dB. Short decays feel tight;
+      long decays create ambient, sustained tails.
+  - name: Stereo Image
+    range: [0, 120]
+    description: >-
+      Width of the diffused tail's stereo field. 120 is fully stereo; lower
+      values narrow toward mono.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Balance between the unprocessed (dry) and processed (wet) signal. On a
+      send/return track set this to 100% wet.
+  - name: In Filter (Low/High Cut)
+    description: >-
+      A band-pass on the signal entering the reverb. Cutting lows keeps the tail
+      from getting muddy; cutting highs makes it darker and more natural.
+  - name: Diffusion
+    description: >-
+      Density of the late reflections. Higher diffusion smooths the tail; lower
+      diffusion makes individual echoes more audible.
+  - name: Chorus
+    description: >-
+      Adds subtle modulation to the tail for a richer, shimmering character.
+use_cases:
+  - Place vocals or drums in a believable room.
+  - Create long ambient pads on a return track.
+  - Glue a mix together with a short shared room reverb.
+tips:
+  - Use Reverb on a return track and automate the send for hands-free control.
+  - Roll off lows with the In Filter to avoid a muddy low end.
+  - Increase Predelay to keep transients punchy while still adding space.

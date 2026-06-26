@@ -1,0 +1,50 @@
+{
+  "description": "Small smoke-test eval set for the Ableton 12 Knowledge Assistant. Each item is a question plus key facts/phrases a good grounded answer should contain. Use it to manually (or with a script) sanity-check retrieval + generation after changing content or prompts.",
+  "items": [
+    {
+      "id": "reverb-decay",
+      "question": "What does the Decay Time parameter on Reverb do?",
+      "expected_contains": ["tail", "fade", "60 dB"]
+    },
+    {
+      "id": "compressor-ratio",
+      "question": "What does the Ratio control on the Compressor do?",
+      "expected_contains": ["above the threshold", "reduced", "limiting"]
+    },
+    {
+      "id": "eq-eight-bands",
+      "question": "How many bands does EQ Eight have and what filter types are available?",
+      "expected_contains": ["eight", "shelf", "bell", "high-pass"]
+    },
+    {
+      "id": "session-vs-arrangement",
+      "question": "What's the difference between Session and Arrangement view?",
+      "expected_contains": ["non-linear", "clip", "timeline", "linear"]
+    },
+    {
+      "id": "limiter-ceiling",
+      "question": "What should I set the Limiter ceiling to and why?",
+      "expected_contains": ["-0.3", "true-peak", "headroom"]
+    },
+    {
+      "id": "editions-suite-only",
+      "question": "Is Operator included in Live 12 Standard?",
+      "expected_contains": ["Suite", "not", "Standard"]
+    },
+    {
+      "id": "warp-modes",
+      "question": "Which warp mode should I use for drums?",
+      "expected_contains": ["Beats", "percussive"]
+    },
+    {
+      "id": "midi-generators",
+      "question": "What MIDI generators does Live 12 have?",
+      "expected_contains": ["Euclidean", "Rhythm", "Shape"]
+    },
+    {
+      "id": "off-topic",
+      "question": "What's the best pizza topping?",
+      "expected_contains": ["Ableton", "Live"]
+    }
+  ]
+}

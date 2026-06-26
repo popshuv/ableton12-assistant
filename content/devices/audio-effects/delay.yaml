@@ -1,0 +1,46 @@
+slug: delay
+name: Delay
+category: audio-effect
+edition: standard
+summary: >-
+  A flexible echo effect with independent left and right delay lines that can be
+  synced to tempo or set in milliseconds. Includes a feedback filter, modulation,
+  and Repitch/Fade modes for analog- and digital-style echoes.
+parameters:
+  - name: Sync / Time (L and R)
+    description: >-
+      Each channel can sync to a note division (e.g. 1/8, dotted 1/8) or run in
+      free milliseconds. Offset left and right for ping-pong or stereo width.
+  - name: Link
+    description: >-
+      Links the left and right delay times so a single control adjusts both.
+  - name: Feedback
+    unit: "%"
+    range: [0, 95]
+    description: >-
+      How much of the delayed signal is fed back into the delay, controlling the
+      number of repeats. High values create long, building echoes.
+  - name: Filter (Freq / Width)
+    description: >-
+      A band-pass in the feedback path so repeats get progressively darker or
+      thinner - key to a natural, analog-style decay.
+  - name: Mode (Repitch/Fade/Jump)
+    description: >-
+      How the delay reacts to time changes. Repitch pitch-shifts like tape; Fade
+      crossfades smoothly; Jump cuts instantly.
+  - name: Modulation (Rate / Amount)
+    description: >-
+      An LFO that modulates delay time for chorus-like movement and tape wobble.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Balance of dry and delayed signal. Use 100% on a return track.
+use_cases:
+  - Add rhythmic ping-pong echoes to a synth or vocal.
+  - Create dub-style feedback swells with the filter engaged.
+  - Thicken a sound with a short slap-back delay.
+tips:
+  - Sync to dotted notes for echoes that groove against the beat.
+  - Lower the feedback filter's frequency for a warmer, analog decay.
+  - Automate Feedback for dub throws on a return track.

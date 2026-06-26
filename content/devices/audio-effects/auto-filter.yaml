@@ -1,0 +1,49 @@
+slug: auto-filter
+name: Auto Filter
+category: audio-effect
+edition: standard
+summary: >-
+  A classic analog-style filter with optional envelope follower and LFO
+  modulation. Use it for sweeps, wah effects, rhythmic movement, and tone
+  shaping. Offers multiple filter circuit models.
+parameters:
+  - name: Filter Type
+    description: >-
+      Low-pass, high-pass, band-pass, or notch. Low-pass is the most common for
+      sweeps and removing highs.
+  - name: Frequency
+    unit: Hz
+    range: [30, 22000]
+    description: >-
+      The cutoff (or center) frequency of the filter - the main control you hear
+      sweeping.
+  - name: Resonance
+    unit: "%"
+    range: [0, 125]
+    description: >-
+      Emphasis at the cutoff frequency. Higher resonance gives a sharper, more
+      vocal or whistling character.
+  - name: Circuit (Filter Model)
+    description: >-
+      Clean (digital) or analog-modeled circuits (OSR, MS2, PRD, SMP) that add
+      coloration and self-oscillation character.
+  - name: LFO Amount / Rate
+    description: >-
+      A low-frequency oscillator that modulates the cutoff for automatic,
+      tempo-syncable movement. Choose waveform and stereo phase.
+  - name: Envelope Amount / Attack / Release
+    description: >-
+      An envelope follower that moves the cutoff in response to the input level,
+      creating auto-wah and dynamic filtering.
+  - name: Quantize Beat
+    description: >-
+      Steps the modulation in time with the tempo for rhythmic, gated filter
+      patterns.
+use_cases:
+  - Build tension with a slow low-pass sweep into a drop.
+  - Add auto-wah movement to a clav, guitar, or synth.
+  - Create rhythmic, tempo-synced filter pulses.
+tips:
+  - Sync the LFO rate to the tempo for musical movement.
+  - Use the envelope follower for funky, dynamic filtering.
+  - Push resonance carefully - it can get loud near self-oscillation.

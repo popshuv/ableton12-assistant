@@ -1,0 +1,48 @@
+slug: saturator
+name: Saturator
+category: audio-effect
+edition: standard
+summary: >-
+  A waveshaping distortion that adds warmth, harmonics, and grit, from subtle
+  analog-style coloration to aggressive clipping. Includes a pre-shaping filter
+  and a flexible waveshaper curve.
+parameters:
+  - name: Drive
+    unit: dB
+    range: [-36, 36]
+    description: >-
+      Input gain pushed into the waveshaper. More drive means more harmonics and
+      distortion.
+  - name: Type (Curve)
+    description: >-
+      Selects the waveshaping curve - Analog Clip, Soft Sine, Medium/Hard Curve,
+      Sinoid Fold, Digital Clip, or a custom Waveshaper.
+  - name: Color (Filter)
+    description: >-
+      A pre-distortion EQ stage (Base/Frequency/Width and Depth) that shapes
+      which frequencies get driven hardest.
+  - name: Output
+    unit: dB
+    description: >-
+      Output level to compensate for the gain added by Drive.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Blends clean and saturated signal for parallel saturation.
+  - name: Soft Clip / DC
+    description: >-
+      Soft Clip rounds off remaining peaks for a smoother result; DC removes any
+      DC offset introduced by asymmetric shaping.
+  - name: Waveshaper (Drive/Lin/Curve/Damp/Depth/Period)
+    description: >-
+      Advanced controls available with the Waveshaper type for fully custom
+      transfer curves.
+use_cases:
+  - Add analog warmth and presence to a clean sound.
+  - Make a bass cut through on small speakers with added harmonics.
+  - Glue and thicken a drum bus with subtle drive.
+tips:
+  - Use low Dry/Wet for parallel saturation that keeps dynamics.
+  - Enable Soft Clip to tame harsh peaks.
+  - Shape the Color filter so only the right band is driven.

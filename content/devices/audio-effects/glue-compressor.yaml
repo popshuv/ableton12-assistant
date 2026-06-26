@@ -1,0 +1,52 @@
+slug: glue-compressor
+name: Glue Compressor
+category: audio-effect
+edition: standard
+summary: >-
+  A bus compressor modeled on a classic analog console compressor, designed to
+  "glue" groups of sounds together. Excellent on drum buses, submixes, and the
+  master for cohesive, punchy results.
+parameters:
+  - name: Threshold
+    unit: dB
+    description: >-
+      Level above which compression begins. Lower it for more gain reduction.
+  - name: Ratio
+    range: ["2:1", "4:1", "10:1"]
+    description: >-
+      Fixed ratios of 2:1, 4:1, or 10:1. 2:1 is gentle bus glue; 10:1 is firm
+      control.
+  - name: Attack
+    unit: ms
+    range: [0.01, 30]
+    description: >-
+      Time before compression engages. Slower attack preserves transient punch.
+  - name: Release
+    description: >-
+      Recovery time, with selectable values and an Auto setting that adapts to
+      the material for natural pumping.
+  - name: Makeup
+    unit: dB
+    description: >-
+      Output gain to restore level lost to compression.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Blends compressed and dry signal for parallel bus compression.
+  - name: Range
+    unit: dB
+    description: >-
+      Limits the maximum amount of gain reduction for gentler, more transparent
+      compression.
+  - name: Soft Clip
+    description: >-
+      A soft clipper on the output to catch peaks and add subtle saturation.
+use_cases:
+  - Glue a drum bus into one cohesive kit.
+  - Add punch and cohesion to a submix or the master.
+  - Gentle 2:1 compression for mix-bus glue.
+tips:
+  - Try 2:1 ratio, slow attack, Auto release for classic bus glue.
+  - Aim for 2-4 dB of gain reduction on a bus.
+  - Use Dry/Wet for parallel compression that keeps transients.

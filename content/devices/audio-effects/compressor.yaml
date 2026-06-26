@@ -1,0 +1,65 @@
+slug: compressor
+name: Compressor
+category: audio-effect
+edition: standard
+summary: >-
+  Reduces the dynamic range of a signal by attenuating audio that exceeds a
+  threshold. Use it to control peaks, even out performances, add punch, and glue
+  elements together. Offers Peak and RMS detection and optional sidechaining.
+parameters:
+  - name: Threshold
+    unit: dB
+    range: [-60, 0]
+    description: >-
+      The level above which compression is applied. Lower the threshold to
+      compress more of the signal.
+  - name: Ratio
+    range: ["1:1", "inf:1"]
+    description: >-
+      How strongly signal above the threshold is reduced. 2:1 is gentle; 4:1 is
+      moderate; 10:1 and above behaves like limiting.
+  - name: Attack
+    unit: ms
+    range: [0.01, 1000]
+    description: >-
+      How quickly compression engages once the threshold is crossed. Slower
+      attacks let transients through for more punch.
+  - name: Release
+    unit: ms
+    range: [1, 3000]
+    description: >-
+      How quickly compression stops after the signal falls below threshold. Too
+      fast can pump; too slow can choke the sound.
+  - name: Knee
+    unit: dB
+    range: [0, 18]
+    description: >-
+      How gradually the ratio is applied around the threshold. A soft (high)
+      knee is smoother; a hard (0 dB) knee is more aggressive.
+  - name: Makeup (Gain)
+    unit: dB
+    description: >-
+      Output gain to compensate for the level lost to compression. Enable Auto
+      to let Live estimate it.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Blends compressed and uncompressed signal for parallel compression,
+      keeping transients while adding density.
+  - name: Model (Peak/RMS)
+    description: >-
+      Peak reacts to instantaneous levels (good for catching transients); RMS
+      reacts to perceived loudness (more musical, gentler).
+  - name: Sidechain
+    description: >-
+      Triggers compression from another track's signal (e.g. ducking a bass
+      under a kick) and includes an EQ to make detection frequency-specific.
+use_cases:
+  - Even out an inconsistent vocal or bass performance.
+  - Add punch to drums with a slow attack and fast release.
+  - Sidechain a pad or bass to duck under the kick.
+tips:
+  - Watch the Gain Reduction meter; aim for a few dB on most sources.
+  - Use parallel compression (lower Dry/Wet) to keep natural dynamics.
+  - Set attack by ear - slower for punch, faster to tame transients.

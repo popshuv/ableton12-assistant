@@ -1,0 +1,55 @@
+slug: eq-eight
+name: EQ Eight
+category: audio-effect
+edition: standard
+summary: >-
+  An eight-band parametric equalizer for shaping tone with precision. Each band
+  can boost or cut a frequency range and switch between filter types. Includes a
+  spectrum analyzer and Mid/Side processing.
+parameters:
+  - name: Band Enable (1-8)
+    description: >-
+      Toggles each of the eight bands on or off. Drag the dots in the display to
+      adjust frequency and gain.
+  - name: Filter Type
+    description: >-
+      Per band: low cut (high-pass), low shelf, bell, notch, high shelf, and
+      high cut (low-pass). Choose the shape that fits the move you need.
+  - name: Frequency
+    unit: Hz
+    range: [10, 22000]
+    description: >-
+      The center (bell/notch) or corner (shelf/cut) frequency the band acts on.
+  - name: Gain
+    unit: dB
+    range: [-15, 15]
+    description: >-
+      Amount of boost or cut for bell and shelf bands. Cut frequencies you want
+      less of before boosting.
+  - name: Q (Resonance)
+    range: [0.1, 18]
+    description: >-
+      Bandwidth of a bell band. High Q is narrow and surgical; low Q is wide and
+      musical.
+  - name: Mode (Stereo/L-R/M-S)
+    description: >-
+      Process the full stereo signal, Left/Right channels separately, or
+      Mid/Side - e.g. widen the sides while keeping the center mono.
+  - name: Scale
+    unit: "%"
+    range: [0, 200]
+    description: >-
+      Scales the gain of all bands at once, letting you dial the overall EQ
+      effect up or down.
+  - name: Output (Gain)
+    unit: dB
+    description: >-
+      Overall output level to compensate for cuts or boosts.
+use_cases:
+  - Carve space for instruments in a busy mix.
+  - High-pass non-bass tracks to clean up low-end buildup.
+  - Use Mid/Side mode to widen a mix without muddying the center.
+tips:
+  - Sweep a narrow boost to find problem frequencies, then cut them.
+  - Use the spectrum analyzer to spot resonances and rumble.
+  - Hold Alt/Option while dragging for fine adjustments.

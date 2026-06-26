@@ -1,0 +1,44 @@
+slug: wavetable
+name: Wavetable
+category: instrument
+edition: standard
+summary: >-
+  A powerful wavetable synthesizer with two oscillators that scan through tables
+  of waveforms, plus a sub oscillator, two filters, and a flexible modulation
+  matrix. Capable of everything from clean basses to evolving, complex textures.
+parameters:
+  - name: Oscillator 1 & 2 (Wavetable + Position)
+    description: >-
+      Each oscillator plays a selectable wavetable. The Position control scans
+      through the table; modulate it for evolving timbres.
+  - name: Sub Oscillator
+    description: >-
+      A simple sine/other sub oscillator for reinforcing the low end.
+  - name: Filters (1 & 2)
+    description: >-
+      Two multimode filters (low/high/band-pass, notch, morph) that can run in
+      series or parallel, with analog-modeled circuit options.
+  - name: Envelopes (Amp / Env 2 / Env 3)
+    description: >-
+      ADSR envelopes for amplitude and free assignment to other parameters via
+      the modulation matrix.
+  - name: LFO 1 & 2
+    description: >-
+      Two tempo-syncable low-frequency oscillators for modulating pitch, filter,
+      wavetable position, and more.
+  - name: Modulation Matrix
+    description: >-
+      Assign sources (envelopes, LFOs, MIDI) to destinations with adjustable
+      amounts for deep, animated patches.
+  - name: Unison
+    description: >-
+      Stacks detuned voices (Classic, Shimmer, Noise, and other modes) for width
+      and thickness.
+use_cases:
+  - Design evolving pads by modulating wavetable position.
+  - Create punchy or growling basses.
+  - Build complex leads with the modulation matrix.
+tips:
+  - Modulate Position with an LFO or envelope for movement.
+  - Use Unison for wide, thick supersaw-style sounds.
+  - Right-click parameters to map modulation quickly.

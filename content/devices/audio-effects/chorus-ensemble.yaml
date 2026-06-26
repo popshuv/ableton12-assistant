@@ -1,0 +1,43 @@
+slug: chorus-ensemble
+name: Chorus-Ensemble
+category: audio-effect
+edition: standard
+summary: >-
+  A modulation effect that layers pitch-modulated copies of the signal to create
+  width, thickness, and movement. Offers Classic, Ensemble, and Vibrato modes
+  for everything from subtle widening to lush, shimmering textures.
+parameters:
+  - name: Mode (Classic/Ensemble/Vibrato)
+    description: >-
+      Classic is a one- or two-delay chorus; Ensemble uses three voices for a
+      richer wash; Vibrato applies pitch modulation only (no dry signal).
+  - name: Amount
+    description: >-
+      Depth of the pitch modulation. More amount yields a more pronounced,
+      detuned chorus.
+  - name: Rate
+    unit: Hz
+    description: >-
+      Speed of the modulation LFO. Slow rates drift gently; fast rates create
+      warble and vibrato.
+  - name: Warmth
+    description: >-
+      Adds subtle low-end character and smooths the modulation for a vintage
+      feel.
+  - name: Feedback
+    description: >-
+      Routes output back to the input for a more resonant, flanger-like tone.
+  - name: Dry/Wet
+    unit: "%"
+    range: [0, 100]
+    description: >-
+      Balance of dry and modulated signal. Lower values widen subtly; higher
+      values create heavy chorus.
+use_cases:
+  - Widen and thicken synths, pads, and guitars.
+  - Add subtle motion to a static sound.
+  - Create lush, vintage ensemble textures.
+tips:
+  - Keep Dry/Wet moderate for natural widening.
+  - Use Vibrato mode for pitch wobble without the dry signal.
+  - Pair with Reverb for spacious, dreamy pads.

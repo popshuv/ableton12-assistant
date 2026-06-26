@@ -1,0 +1,40 @@
+slug: drum-rack
+name: Drum Rack
+category: instrument
+edition: standard
+summary: >-
+  A container instrument that maps samples or instruments to a grid of pads, each
+  with its own chain of devices. The standard way to build drum kits and sliced
+  beats in Live, with per-pad effects, choke groups, and submix routing.
+parameters:
+  - name: Pads (Drum Cells)
+    description: >-
+      A 4x4 (scrollable) grid where each pad holds a sample or instrument plus
+      its own effects chain, mapped to a MIDI note.
+  - name: Choke Groups
+    description: >-
+      Assign pads to a choke group so one cuts off another - classic open/closed
+      hi-hat behavior.
+  - name: Send / Return Chains
+    description: >-
+      Built-in returns let pads share effects like reverb via per-pad send
+      controls.
+  - name: Volume / Pan / Mute / Solo (per pad)
+    description: >-
+      Per-pad mixer controls for balancing the kit, accessible in the rack's
+      mixer view.
+  - name: Macro Controls
+    description: >-
+      Eight macros to map and perform multiple pad/device parameters at once.
+  - name: Simpler (per pad)
+    description: >-
+      Dropping a sample on a pad loads it into Simpler, giving warp, envelope,
+      filter, and playback-mode control per drum.
+use_cases:
+  - Build a custom drum kit from individual samples.
+  - Slice a loop to a Drum Rack for re-sequencing.
+  - Layer multiple samples on one pad for fuller hits.
+tips:
+  - Use choke groups for realistic hi-hat behavior.
+  - Route pads to return chains to share a reverb or delay.
+  - Map macros to perform fills and variations live.

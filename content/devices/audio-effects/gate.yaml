@@ -1,0 +1,50 @@
+slug: gate
+name: Gate
+category: audio-effect
+edition: standard
+summary: >-
+  A noise gate that silences or attenuates audio below a threshold. Use it to
+  remove background noise, tighten drums, and create rhythmic gating effects.
+  Supports sidechain triggering.
+parameters:
+  - name: Threshold
+    unit: dB
+    range: [-70, 6]
+    description: >-
+      The level the signal must exceed for the gate to open. Signal below it is
+      attenuated.
+  - name: Return (Hysteresis)
+    unit: dB
+    description: >-
+      How far below the threshold the signal must fall before the gate closes,
+      preventing rapid chattering near the threshold.
+  - name: Attack
+    unit: ms
+    description: >-
+      How quickly the gate opens once the threshold is crossed. Fast for
+      transients; slower to fade in.
+  - name: Hold
+    unit: ms
+    description: >-
+      How long the gate stays open after the signal drops below threshold.
+  - name: Release
+    unit: ms
+    description: >-
+      How quickly the gate closes after the hold time, shaping the tail.
+  - name: Floor
+    unit: dB
+    description: >-
+      The amount of attenuation when the gate is closed. Set to -inf for full
+      silence, or partial for subtle ducking.
+  - name: Sidechain
+    description: >-
+      Open the gate from another signal, and use the sidechain EQ to trigger on a
+      specific frequency band.
+use_cases:
+  - Remove hum, hiss, or bleed between phrases.
+  - Tighten the tails of drum hits.
+  - Create rhythmic, stuttered gating from a sidechain trigger.
+tips:
+  - Use Return to stop the gate from chattering near the threshold.
+  - Add a little Hold to avoid cutting off natural decays.
+  - Set Floor above -inf for gentle ducking instead of hard gating.

@@ -1,0 +1,43 @@
+slug: limiter
+name: Limiter
+category: audio-effect
+edition: standard
+summary: >-
+  A mastering-grade brickwall limiter that prevents the signal from exceeding a
+  set ceiling. Typically placed last on the master to maximize loudness while
+  avoiding clipping.
+parameters:
+  - name: Gain
+    unit: dB
+    range: [-12, 12]
+    description: >-
+      Input gain applied before limiting. Increase it to push more signal into
+      the limiter for greater loudness.
+  - name: Ceiling
+    unit: dB
+    range: [-12, 0]
+    description: >-
+      The maximum output level. Set just below 0 dB (e.g. -0.3 dB) to leave true-
+      peak headroom for lossy encoders.
+  - name: Release
+    description: >-
+      How quickly the limiter recovers after attenuating a peak. Auto adapts to
+      the program; manual settings trade transparency for control.
+  - name: Lookahead
+    unit: ms
+    range: [1.5, 6]
+    description: >-
+      How far ahead the limiter analyzes to catch transients. Longer lookahead
+      is more transparent on sharp peaks.
+  - name: Stereo / L-R Link
+    description: >-
+      Link limits both channels together (preserves stereo image) or
+      independently (can react harder on one side).
+use_cases:
+  - Final loudness stage on the master bus.
+  - Catch stray peaks before bouncing.
+  - Prevent clipping when summing many tracks.
+tips:
+  - Set the Ceiling to about -0.3 dB for safe true-peak headroom.
+  - Use a Limiter only at the very end of the master chain.
+  - Watch the gain reduction - heavy limiting flattens dynamics and can pump.
